@@ -1,0 +1,18 @@
+# Source material — copyrighted, not redistributed
+*.pdf
+
+# Local venvs / state
+.venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
